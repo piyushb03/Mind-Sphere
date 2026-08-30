@@ -1,5 +1,4 @@
 # Ignore environment variables and secrets
-.env
 
 # Ignore local database files
 instance/
@@ -25,3 +24,5 @@ dist/
 # Ignore test coverage and logs
 .coverage
 *.log
+config.bat
+node_modules
